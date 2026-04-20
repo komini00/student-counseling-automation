@@ -1,0 +1,32 @@
+# ===== 실제 개인정보 =====
+students.txt
+students_*.txt
+!students_example.txt
+
+# ===== Solapi 키 / 발신자 — 커밋하지 말 것 =====
+# config.json은 템플릿이므로 그대로 둬도 되지만,
+# 실제 키를 덮어쓴 config를 커밋하지 않도록 주의
+config.local.json
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Editor =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== 기타 =====
+*.log
+*.tmp
+*.bak
